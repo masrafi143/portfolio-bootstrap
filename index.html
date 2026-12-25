@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Masrafi | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+/>
+  <style>
+    body { background: #1a1a1a; }
+    .accent { color: #0ff; }
+    .box { max-width: 972px; border: 1px solid #808080; }
+    .photo { max-width: 300px; aspect-ratio: 300 / 430; object-fit: cover; }
+    .logo { object-fit: cover; }
+  </style>
+</head>
+<body class="text-white">
+
+
+  <!-- Navbar -->
+  <header class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3 py-3">
+    <img src="./images/logo.png" alt="Logo" class="logo" width="125" height="125">
+    <nav class="d-flex flex-wrap justify-content-center align-items-center gap-4">
+      <a href="#home" class="link-light text-decoration-none fs-4 fw-bold">Home</a>
+      <a href="#portfolio" class="link-light text-decoration-none fs-4 fw-bold">Portfolio</a>
+      <a href="#skills" class="link-light text-decoration-none fs-4 fw-bold">Skills</a>
+      <a href="#home" class="link-light text-decoration-none fs-4 fw-bold">About</a>
+      <a href="./Mohammad-Masrafi-Resume.pdf" class="btn btn-info text-white" download="Mohammad-Masrafi-Resume.pdf"> Resume <i class="fa-solid fa-download"></i></a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section id="home" class="row g-4 align-items-center py-4">
+      <div class="col-md-8 col-lg-9 order-2 order-md-1">
+        <h1 class="accent fw-bold display-3">HI !<br>I'M MOHAMMAD MASRAFI</h1>
+        <p class="fs-4 fw-medium">Full Stack Web Developer</p>
+        <p class="col-lg-9 fs-5 mt-5">I'm a passionate Full Stack Web Developer. I love creating modern, responsive, and interactive web applications using the latest technologies.</p>
+        <div class="d-flex align-items-center gap-4 mt-4">
+          <a href="https://github.com/masrafi143/" target="_blank" class="accent" aria-label="GitHub"><img height="40" width="80" src="./images/GitHub-Logo.png" alt=""></a>
+          <a href="https://linkedin.com/mohammad-masrafi/" target="_blank" class="accent" aria-label="LinkedIn"><img height="40" width="40" src="./images/linkedIn_logo.png" alt=""></a>
+          <a href="https://www.youtube.com/@mohammad.masrafi.369" target="_blank" class="accent" aria-label="LinkedIn"><img height="40" width="55" src="./images/YouTube.png" alt=""></a>
+          <a href="Mohammad-Masrafi-Resume.pdf" class="btn btn-info text-white" download="Mohammad-Masrafi-Resume.pdf"> Resume <i class="fa-solid fa-download"></i></a>
+        </div>
+      </div>
+      <div class="col-md-4 col-lg-3 order-1 order-md-2">
+        <img src="./images/MohammadMasrafi.jpg" alt="Mohammad Masrafi" class="photo d-block w-100 mx-auto border border-secondary">
+      </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio" class="py-5">
+      <h2 class="text-center display-5 mb-5">Portfolio</h2>
+    <!-- FinEase -->
+    <article class="box row g-3 mx-auto mb-5 pb-3">
+      <div class="col-lg-6">
+        <div id="finease" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="./images/FinEase1.png" class="d-block w-100" alt="FinEase screenshot 1">
+            </div>
+            <div class="carousel-item">
+              <img src="./images/FinEase2.png" class="d-block w-100" alt="FinEase screenshot 2">
+            </div>
+            <div class="carousel-item">
+              <img src="./images/FinEase3.png" class="d-block w-100" alt="FinEase screenshot 3">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#finease" data-bs-slide="prev" aria-label="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#finease" data-bs-slide="next" aria-label="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h3 class="accent fw-bold">FinEase
+          <a href="https://github.com/masrafi143/FinEase-PH-B12-Assignment-10" target="_blank" class="accent ms-2" aria-label="FinEase code"><svg width="24" height="24" fill="currentColor"><use href="#github"/></svg></a>
+          <a href="https://finease-6760b.web.app/" target="_blank" class="accent ms-2" aria-label="FinEase live site"><svg width="24" height="24" fill="currentColor"><use href="#youtube"/></svg></a>
+        </h3>
+        <p>FinEase is a modern financial management platform designed to simplify personal and small business finance. It helps users track income, expenses, goals, and financial insights in a clean and interactive interface.</p>
+        <ul>
+          <li>User Authentication</li>
+          <li>Smart Budget Tracker</li>
+          <li>Editable Profile</li>
+          <li>Responsive Design</li>
+        </ul>
+        <div class="d-flex flex-wrap gap-2"><span class="badge text-bg-secondary fs-6">React.js</span><span class="badge text-bg-secondary fs-6">Tailwind CSS</span><span class="badge text-bg-secondary fs-6">Node.js</span></div>
+      </div>
+    </article>
+    <!-- GreenNest -->
+    <article class="box row g-3 mx-auto mb-5 pb-3">
+      <div class="col-lg-6">
+        <div id="greennest" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="./images/GreenNest1.png" class="d-block w-100" alt="GreenNest screenshot 1">
+            </div>
+            <div class="carousel-item">
+              <img src="./images/GreenNest2.png" class="d-block w-100" alt="GreenNest screenshot 2">
+            </div>
+            <div class="carousel-item">
+              <img src="./images/GreenNest3.png" class="d-block w-100" alt="GreenNest screenshot 3">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#greennest" data-bs-slide="prev" aria-label="prev">
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#greennest" data-bs-slide="next" aria-label="next">
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h3 class="accent fw-bold">GreenNest
+          <a href="https://github.com/masrafi143/GreenNest-PH-B12-Assignment-09" target="_blank" class="accent ms-2" aria-label="GreenNest code"><svg width="24" height="24" fill="currentColor"><use href="#github"/></svg></a>
+          <a href="https://green-nest-d074d.web.app/" target="_blank" class="accent ms-2" aria-label="GreenNest live site"><svg width="24" height="24" fill="currentColor"><use href="#youtube"/></svg></a>
+        </h3>
+        <p>GreenNest is designed to promote indoor greenery and mindful living.This is a React + Firebase single-page web application where users can explore indoor plants, learn about their care, and book expert consultations — all from one calming interface..</p>
+        <ul>
+          <li>Discover different indoor plants</li>
+          <li>Learn about plant care and maintenance</li>
+          <li>Manage their profile and preferences</li>
+          <li> Enjoy secure authentication via Firebase</li>
+        </ul>
+        <div class="d-flex flex-wrap gap-2"><span class="badge text-bg-secondary fs-6">React.js</span><span class="badge text-bg-secondary fs-6">Tailwind CSS</span><span class="badge text-bg-secondary fs-6">Firebase Auth</span></div>
+      </div>
+    </article>
+    </section>
+
+    <!-- Skills and Education -->
+    <section id="skills" class="row g-5 align-items-center py-4">
+      <div class="col-lg-6">
+        <h3 class="mt-4">Frontend:</h3>
+        <div class="d-flex flex-wrap gap-3"><span class="badge text-bg-secondary fs-6">HTML</span><span class="badge text-bg-secondary fs-6">CSS</span><span class="badge text-bg-secondary fs-6">Tailwind CSS</span><span class="badge text-bg-secondary fs-6">JavaScript</span><span class="badge text-bg-secondary fs-6">React.js</span><span class="badge text-bg-secondary fs-6">DaisyUI</span><span class="badge text-bg-secondary fs-6">Bootstrap</span></div>
+        <h3 class="mt-4">Backend:</h3>
+        <div class="d-flex flex-wrap gap-3"><span class="badge text-bg-secondary fs-6">Node.js</span><span class="badge text-bg-secondary fs-6">Express.js</span><span class="badge text-bg-secondary fs-6">MongoDB</span><span class="badge text-bg-secondary fs-6">SQL</span><span class="badge text-bg-secondary fs-6">REST APIs</span><span class="badge text-bg-secondary fs-6">JWT Authentication</span></div>
+        <h3 class="mt-4">Tools:</h3>
+        <div class="d-flex flex-wrap gap-3"><span class="badge text-bg-secondary fs-6">Git</span><span class="badge text-bg-secondary fs-6">GitHub</span><span class="badge text-bg-secondary fs-6">Postman</span><span class="badge text-bg-secondary fs-6">VSCode</span><span class="badge text-bg-secondary fs-6">Figma</span><span class="badge text-bg-secondary fs-6">Chrome DevTools</span></div>
+      </div>
+      <div class="col-lg-6 text-center">
+        <h2 class="accent fw-bold display-5 mb-4">My Education</h2>
+        <h5>B.Sc in Software Engineering,<br>Daffodil International University</h5>
+        <h5 class="mt-4">HSC,<br>Govt Debendra College</h5>
+        <h5 class="mt-4">SSC,<br>Manikganj Govt High School</h5>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+      <h2 class="text-center display-5 mb-5">Contact with Me</h2>
+      <form class="box mx-auto p-4" action="mailto:masrafiofficial143@gmail.com" method="post" enctype="text/plain">
+        <div class="col-md-6 mx-auto text-center">
+          <input type="text" name="Name" class="form-control mb-3" placeholder="please type your name" aria-label="Name" required>
+          <input type="email" name="Email" class="form-control mb-3" placeholder="please type your Email" aria-label="Email" required>
+          <textarea name="Message" class="form-control mb-3" rows="3" placeholder="Type here message" aria-label="Message" required></textarea>
+          <button type="submit" class="btn btn-secondary w-100 py-3 fw-bold accent">Send</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center py-5 border-top">
+    <p class="mb-2">Copyright © 2026 | Mohammad Masrafi</p>
+    <p>Manikganj, Dhaka, Bangladesh</p>
+    <div class="d-flex justify-content-center gap-5">
+          <a href="https://github.com/masrafi143/" target="_blank" class="accent" aria-label="GitHub"><img height="40" width="80" src="./images/GitHub-Logo.png" alt=""></a>
+          <a href="https://linkedin.com/mohammad-masrafi/" target="_blank" class="accent" aria-label="LinkedIn"><img height="40" width="40" src="./images/linkedIn_logo.png" alt=""></a>
+          <a href="https://www.youtube.com/@mohammad.masrafi.369" target="_blank" class="accent" aria-label="LinkedIn"><img height="40" width="55" src="./images/YouTube.png" alt=""></a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
